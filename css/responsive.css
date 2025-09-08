@@ -1,0 +1,189 @@
+/* ------ Medium devices (tablets, 1280px and up) -----*/
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1220px;
+  }
+}
+
+/* ------ Medium devices (tablets, 1279.99px and 1080px) -----*/
+@media (min-width: 1080px) and (max-width: 1279.99px) {
+  .container {
+    max-width: 1020px;
+  }
+
+  html {
+    font-size: 55%;
+  }
+}
+
+/* ------ Medium devices (tablets, 1079.99px and 992px) -----*/
+@media (min-width: 992px) and (max-width: 1079.99px) {
+  .container {
+    max-width: 970px;
+  }
+
+  html {
+    font-size: 50%;
+  }
+}
+
+/* ------ Medium devices (tablets, 991px and down) -----*/
+@media (max-width: 991px) {
+  html {
+    font-size: 62.5%;
+  }
+
+  .container {
+    max-width: 740px;
+  }
+
+  .select_cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .radio_btns {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .card.v2 .card_img img {
+    height: 24rem;
+  }
+
+  .form_box .row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .select-container {
+    margin-bottom: 3rem;
+  }
+
+  .custom-select-box select {
+    font-size: 2.3rem;
+  }
+}
+
+/*----- sm devices (tablets, 767px and down) -----*/
+@media (max-width: 767px) {
+
+  /* ============ default styles ============ */
+  html {
+    font-size: 55%;
+  }
+
+  .container {
+    max-width: 540px;
+  }
+
+  .select_cards {
+    grid-template-columns: 1fr;
+  }
+
+  .radio_btns {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .form_box .row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .line {
+    display: none;
+  }
+
+  .buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .buttons .button {
+    width: 100%;
+  }
+
+  .buttons_wrap {
+    width: 100%;
+  }
+
+  .accordion_btn_right {
+    font-size: 2.2rem;
+  }
+
+  .number {
+    width: 4rem;
+    height: 4rem;
+    font-size: 2rem;
+  }
+
+  .arrow img {
+    width: 1.5rem;
+  }
+
+  .accordion_button {
+    gap: 1rem;
+    padding: 1.2rem 1.8rem;
+    border-radius: 1.6rem;
+  }
+
+  .bottom_content>p {
+    font-size: 2rem;
+  }
+
+  .bottom_content>p span.f_700 {
+    font-size: 2.5rem;
+  }
+
+  .rb_right {
+    font-size: 2.4rem;
+  }
+
+  .button.v2 p {
+    line-height: 1;
+  }
+
+  .button.v2 {
+    font-size: 2.45rem;
+    text-align: center;
+    height: 6rem;
+  }
+
+  .form_box p {
+    font-size: 2rem;
+  }
+
+  .form_box h5 {
+    font-size: 2.4rem;
+    line-height: 1;
+    padding-bottom: 0.5rem;
+  }
+
+  .form_box {
+    padding: 3rem 2rem;
+  }
+
+  .accordion_area {
+    padding: 7rem 0;
+  }
+
+  .info-text {
+    display: none;
+  }
+
+  .select_items {
+    display: grid;
+    align-items: start;
+  }
+}
+
+/*----- xs devices (landscape phones, 575px and down) -----*/
+@media (max-width: 575px) {
+  html {
+    font-size: 2.32vw;
+  }
+
+  .container {
+    padding: 0 2rem;
+    max-width: 100%;
+  }
+}
